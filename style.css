@@ -1,0 +1,272 @@
+body{
+    background: linear-gradient(hsl(214, 47%, 23%), hsl(237, 49%, 15%));
+    background-repeat: no-repeat;
+    margin: 0;
+    font-family: sans-serif;
+    padding: 0;
+}
+.container{
+    padding: 2.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.score-container{
+    display: flex;
+    border: 3px solid hsl(217, 16%, 45%);
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 7px;
+    padding: 0.5rem;
+    width: 100%;
+    max-width: 500px;
+}
+.score-container div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.logo {
+    padding: 1rem;
+}
+.logo img{
+    padding: 0;
+    margin: 0;
+    width: 100px
+}
+.score{
+    padding: 0.5rem;
+}
+.score-board{
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 5px;
+    padding: 1rem;
+    width: 200px;
+    margin-left: 4rem;
+    box-shadow: 0 5px 5px #1d1d1d;
+}
+.score-board div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.score-board div p{
+    margin: 0;
+}
+.score-text{
+    color: hsl(229, 64%, 46%);
+    font-weight: 600;
+}
+.score-result{
+    color: hsl(229, 25%, 31%);
+    font-size: 3rem;
+    font-weight: 700;
+}
+.game{
+    margin-top: 7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.triangle img{
+    width: 150px;
+}
+.btn div:active{
+    box-shadow: inset 0 8px 0px hsl(224, 20%, 77%);
+}
+.buttons{
+    position: absolute;
+    display: flex;
+    height: 300px;
+    flex-direction: column;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+}
+.btn {
+    width: 105px;
+    height: 105px;
+    border-radius: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.paper-scissors{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    top: 0
+}
+.btn div{
+    background-color: hsl(180, 2%, 91%);
+    border-radius: 100%;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset 0 5px 0px hsl(224, 20%, 77%);
+}
+.btn div img{
+    width: 35px;
+}
+.paper{
+    background: linear-gradient(hsl(230, 89%, 62%), hsl(230, 89%, 65%));
+    box-shadow: 0 5px 0px hsl(230, 63%, 47%);
+}
+.scissors{
+    background: linear-gradient(hsl(39, 89%, 49%), hsl(40, 84%, 53%));
+    box-shadow: 0 5px 0px hsl(28, 75%, 45%);
+}
+.rock{
+    background: linear-gradient(hsl(349, 71%, 52%), hsl(349, 70%, 56%));
+    box-shadow: 0 5px 0px hsl(346, 75%, 36%);
+}
+.rules{
+    display: flex;
+    margin-top: 9rem;
+}
+.rules button{
+    padding: 0.7rem 2rem;
+}
+.rules button{
+    border-radius: 10px;
+    border: 2px solid hsl(217, 16%, 45%);
+    background-color: transparent;
+    color: white;
+    font-weight: 700;
+}
+.choices{
+    display: none;
+    gap: 4rem;
+    margin-top: 5rem;
+}
+.players-choice, .computers-choice{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+.players-choice .text, .computers-choice .text{
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+}
+.empty-btn{
+    width: 100px;
+    height: 100px;
+    background-color: hsl(237, 49%, 15%);
+    border-radius: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+.game-display{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.game-result{
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 4rem;
+}
+.display{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+#display{
+    font-size: 3rem;
+    font-weight: 700;
+    color: white;
+    margin: 1rem 0 0 0;
+}
+.reset-btn{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#reset-btn{
+    height: 40px;
+    padding: 1.5rem 3.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    border: none;
+    background-color: white;
+    margin-top: 1rem;
+    color: hsl(237, 49%, 15%);
+    font-weight: 600;
+}
+.rules-container{
+    position: absolute;
+    height: 100%;
+    top: 0;
+    background-color: white;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+.rules-container h1{
+    margin: 6rem;
+}
+.rules-paper-scissors{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    gap: 4rem;
+}
+.left{
+    transform: rotateZ(90deg);
+}
+.arrows{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.rules-rock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rules-text{
+    font-size: 10px;
+    color: hsl(217, 16%, 45%);
+    font-weight: 700;
+    margin: 0;
+    padding: 0;
+}
+.rules-arrow{
+    font-size: 1px;
+    margin: 0;
+    padding: 0;
+}
+.down-right{
+    transform: rotateZ(-20deg);
+}
+.arrows div{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

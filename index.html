@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Rock, Paper, Scissors</title>
+</head>
+<body>
+  <div class="container">
+    <div class="score-container">
+      <div>
+        <div class="logo">
+          <img src="images/logo.svg"/>
+        </div>
+        <div class="score">
+          <div class="score-board">
+            <div>
+              <p class="score-text">score</p>
+              <p class="score-result" id="score-result">0</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="game" id="game">
+      <div class="triangle">
+        <img src="images/bg-triangle.svg" />
+      </div>
+      <div class="buttons">
+        <div class="paper-scissors">
+          <div class="paper btn">
+            <div class="game-btn" id="paper">
+              <img src="images/icon-paper.svg" />
+            </div>
+          </div>
+          <div class="scissors btn">
+            <div class="game-btn" id="scissors">
+              <img src="images/icon-scissors.svg" />
+            </div>
+          </div>
+        </div>
+        <div class="rock btn">
+          <div class="game-btn" id="rock">
+            <img src="images/icon-rock.svg" />
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="game-display">
+      <div class="choices" id="choices">
+        <div class="players-choice">
+          <div class="text">
+            <p>YOU PICKED</p>
+          </div>
+          <div class="empty-btn" id="player"></div>
+        </div>
+        <div class="computers-choice">
+          <div class="text">
+            <p>THE HOUSE PICKED</p>
+          </div>
+          <div class="empty-btn"  id="computer"></div>
+        </div>
+      </div>
+      <div class="game-result" id="game-result">
+        <div class="display">
+          <p id="display">YOU WIN</p>
+        </div>
+        <div class="reset-btn">
+          <button id="reset-btn">
+            PLAY AGAIN
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="rules">
+      <button id="rules">RULES</button>
+    </div>
+  </div>
+  <!--
+    <div class="rules-container">
+    <h1>RULES</h1>
+    <div class="rules-buttons">
+      <div class="rules-paper-scissors">
+        <div class="rules-paper rules-btn">
+          <div class="rules-game-btn">
+            <img src="images/icon-paper.svg" />
+          </div>
+        </div>
+        <div>
+          <p class="rules-text">BEATS</p>
+          <p class="left rules-arrow"><img src="images/icon-arrow-down.svg"/></p>
+        </div>
+        <div class="rules-scissors rules-btn">
+          <div class="rules-game-btn">
+            <img src="images/icon-scissors.svg" />
+          </div>
+        </div>
+      </div>
+      <div class="arrows">
+        <div class="arrow-to-rock">
+          <p class="rules-text">BEATS</p>
+          <p class="down-right rules-arrow"><img src="images/icon-arrow-down.svg"/></p>
+        </div>
+        <div class="arrow-from-rock">
+          <p class="down-left rules-arrow"><img src="images/icon-arrow-down.svg"/></p>
+          <p class="rules-text">BEATS</p>
+        </div>
+      </div>
+      <div class="rules-rock rules-btn">
+        <div class="rules-game-btn">
+          <img src="images/icon-rock.svg" />
+        </div>
+      </div>
+    </div>
+  </div>
+  -->
+  <script src="script.js"></script>
+</body>
+</html>
